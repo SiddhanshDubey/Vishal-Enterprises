@@ -1,0 +1,18 @@
+{
+  "name": "vishal-enterprises",
+  "version": "1.0.0",
+  "description": "Vishal Enterprises, Amravati MIDC — public catalog + secure admin (Node + SQLite, Postgres/Supabase documented)",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test tests/app.test.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "create-admin": "node scripts/create-admin.js"
+  },
+  "engines": { "node": ">=22" },
+  "license": "UNLICENSED",
+  "private": true
+}
